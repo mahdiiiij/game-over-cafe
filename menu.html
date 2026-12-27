@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>منوی GAME OVER CAFE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="menu-section" id="menu">
+
+        <div class="menu-heading">
+            <span>SELECT YOUR ITEM</span>
+            <h1>منوی کافه</h1>
+        </div>
+
+        <div class="menu-controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="جستجوی محصول..."
+            >
+
+            <div class="categories">
+
+                <button class="category-btn active" data-category="all">همه</button>
+                <button class="category-btn" data-category="breakfast">صبحانه</button>
+                <button class="category-btn" data-category="fastfood">فست فود</button>
+                <button class="category-btn" data-category="appetizer">پیش غذا</button>
+                <button class="category-btn" data-category="coffee">قهوه</button>
+                <button class="category-btn" data-category="hot">نوشیدنی گرم</button>
+                <button class="category-btn" data-category="cold">نوشیدنی سرد</button>
+                <button class="category-btn" data-category="cake">کیک</button>
+                <button class="category-btn" data-category="hookah">قلیان</button>
+
+            </div>
+
+        </div>
+
+        <div class="product-container" id="products"></div>
+
+        <p id="emptyMessage" style="display:none;">
+            محصولی پیدا نشد.
+        </p>
+
+        <a href="index.html" class="back-home">
+            بازگشت به صفحه اصلی
+        </a>
+
+    </main>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
